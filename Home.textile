@@ -149,10 +149,10 @@ git branch new-branch # 產生新的 branch (名稱: new-branch), 若沒有特�
 git branch -a # 列出所有 branch
 
 Git checkout 切換 branch
-git checkout branch-name   # 切換到 branch-name
-git checkout b newbranch    # 由現在的環境為基礎, 建立新的 branch
-git checkout filename           # 還原檔案到 Repository 狀態
-git checkout - *                     # 恢復到上一次 Commit 的狀態(* 改成檔名, 就可以只恢復那個檔案)
+git checkout branch-name              # 切換到 branch-name
+git checkout b newbranch              # 由現在的環境為基礎, 建立新的 branch
+git checkout filename                 # 還原檔案到 Repository 狀態
+git checkout - *                      # 恢復到上一次 Commit 的狀態(* 改成檔名, 就可以只恢復那個檔案)
 git checkout .                        #本地所有修改的。没有的提交的，都返回到原来的状态
 
 For all unstaged files in current working directory use:
