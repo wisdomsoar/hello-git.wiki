@@ -37,9 +37,9 @@ git init
 git remote
 origin
 
-!!!!!!!!!!!!!!!!!!!!!!!!!!移掉原本可能有的.git!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+移掉原本可能有的.git!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 rm -rf $(find . -name .git) &&
-!!!!!!!!!!!!!!!!!!!!!!!!!!移掉原本可能有的.git!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+移掉原本可能有的.git!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 cd existing_folder
 git init
 git remote add origin git@172.16.201.30:qsip2/s-auto-gen3-hlos_dev_boot_r00002.2.git
