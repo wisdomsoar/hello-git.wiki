@@ -1,6 +1,3 @@
-Welcome to the hello-git wiki!
-# hello-git
-git memo
 
 ref: https://blog.longwin.com.tw/2009/05/git-learn-initial-command-2009/
 Git 初學筆記 - 指令操作教學
